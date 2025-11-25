@@ -281,4 +281,3 @@ window.addEventListener('beforeunload', () => {
   localStorage.setItem('analytics.started', String(analytics.started));
   localStorage.setItem('analytics.submitted', String(analytics.submitted));
 });
-+--

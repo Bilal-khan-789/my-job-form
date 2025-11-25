@@ -48,6 +48,7 @@
   margin: 0 0.75rem;                            /* Space between links */
   font-weight: 500;                             /* Slightly bold for readability */
   transition: color 0.2s ease, transform 0.2s ease;
+  /*  */
 }
 
 /* 🌈 HOVER & ACTIVE LINK STYLES */
